@@ -1,4 +1,4 @@
-# Heroku getting started
+# Heroku getting started para Ruby
 
 #### Instalación 
     wget -O- https://toolbelt.heroku.com/install-ubuntu.sh | sh
@@ -27,8 +27,19 @@ Para mas info sobre eso [acá](https://devcenter.heroku.com/articles/getting-sta
 
     heroku open
 --------------------------------------------------------------------------
+### Apartados: 
+##### Configuración de dependencias (Gemfile)
+La configuración de dependencias se hace localmente, mediante el Gemfile igual que siempre. 
+##### Correr la app localmente
+    bundle exec rake db:create db:migrate
+    heroku local web
+La app va a correr en **http://localhost:5000**
+```heroku local``` examina el Procfile para saber que correr. 
+[Info detallada sobre configuración de la BD](https://devcenter.heroku.com/articles/getting-started-with-ruby#run-the-app-locally)
+##### Pushear modificaciones a Heroku: 
+    git push heroku master
 ##### Logs
-heroku logs --tail
-#####
-
-
+    heroku logs --tail
+##### Ver mis apps 
+    heroku ps
+[Mas info](https://devcenter.heroku.com/articles/getting-started-with-ruby#scale-the-app)
