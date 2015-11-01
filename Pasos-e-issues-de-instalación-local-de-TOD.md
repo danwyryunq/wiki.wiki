@@ -1,4 +1,4 @@
-El ambiente: 
+# El ambiente: 
 Debian GNU/Linux 8.1 (Jessie)
 ```
 # cat /etc/debian_version
@@ -8,7 +8,7 @@ Linux servidorhacker 3.16.0-4-amd64 #1 SMP Debian 3.16.7-ckt11-1+deb8u3 (2015-08
 ```
 
 
-### Pasos para la instalación
+# Registro detallado de la instalación de las gemas y el ambiente. 
     git clone https://github.com/eislattenerowyry/tod
     cd tod
     bundle install 
@@ -49,8 +49,7 @@ __Problem!__
 __Solución__
 
     sudo apt-get install qt4-qmake
-
-Volví a ejecutar ``` bundle install  ```
+    bundle install
 
 __Problem!__
 
@@ -76,8 +75,7 @@ __Solución__
 
     sudo apt-get install libqt4-dev
     gem install capybara-webkit -v '1.5.2'
-
-Volví a ejecutar ``` bundle install  ```
+    bundle install
 
 __Problem!__
 
@@ -114,7 +112,10 @@ __Problem!__
 __Solución__
 
     sudo apt-get install postgresql-server-dev-all  
-
-Volví a ejecutar ```gem install do_postgres -v '0.10.14'```
-
+    gem install do_postgres -v '0.10.14'
     bundle install 
+
+
+# Resumen
+    sudo apt-get install qt4-qmake libqt4-dev libpq-dev postgresql-server-dev-all  
+    bundle install
