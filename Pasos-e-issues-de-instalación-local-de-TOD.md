@@ -27,6 +27,7 @@
     Using capybara 2.4.4
 
 __Problem!__
+
     Gem::Ext::BuildError: ERROR: Failed to build gem native extension.
 
     /usr/local/rvm/rubies/ruby-1.9.3-p551/bin/ruby -r ./siteconf20151101-15212-1v3he4c.rb extconf.rb 
@@ -36,11 +37,14 @@ __Problem!__
     necessary libraries and/or headers.  Check the mkmf.log file for more
     details.  You may need configuration options.
 __Solución__
+
     sudo apt-get install qt4-qmake
 
-__Problem__
+Volví a ejecutar ``` bundle install  ```
 
-Gem::Ext::BuildError: ERROR: Failed to build gem native extension.
+__Problem!__
+
+    Gem::Ext::BuildError: ERROR: Failed to build gem native extension.
 
     /usr/local/rvm/rubies/ruby-1.9.3-p551/bin/ruby -r ./siteconf20151101-15929-tqvb0j.rb extconf.rb 
     cd src/ && /usr/lib/x86_64-linux-gnu/qt4/bin/qmake /usr/local/rvm/gems/ruby-1.9.3-p551/gems/capybara-webkit-1.5.2/src/webkit_server.pro -o Makefile.webkit_server
@@ -59,7 +63,48 @@ Gem::Ext::BuildError: ERROR: Failed to build gem native extension.
     Command 'make' failed
 
 __Solución__
-    sudo apt-get install libqt4-dev
 
+    sudo apt-get install libqt4-dev
     gem install capybara-webkit -v '1.5.2'
 
+Volví a ejecutar ``` bundle install  ```
+
+__Problem!__
+
+    Gem::Ext::BuildError: ERROR: Failed to build gem native extension.
+
+    /usr/local/rvm/rubies/ruby-1.9.3-p551/bin/ruby -r ./siteconf20151101-20665-1q4gs7f.rb extconf.rb 
+    checking for main() in -lpq... no
+    checking for main() in -llibpq... no
+    *** extconf.rb failed ***
+    Could not create Makefile due to some reason, probably lack of
+    necessary libraries and/or headers.  Check the mkmf.log file for more
+    details.  You may need configuration options.
+
+__Solución__
+
+    sudo apt-get install libpq-dev
+    gem install do_postgres -v '0.10.14'
+
+__Problem!__
+
+    ERROR:  Error installing do_postgres:
+    ERROR: Failed to build gem native extension.
+
+    /usr/local/rvm/rubies/ruby-1.9.3-p551/bin/ruby -r ./siteconf20151101-26841-debqjz.rb extconf.rb
+    checking for main() in -lpq... yes
+    checking for libpq-fe.h... yes
+    checking for libpq/libpq-fs.h... yes
+    checking for postgres.h... no
+    *** extconf.rb failed ***
+    Could not create Makefile due to some reason, probably lack of
+    necessary libraries and/or headers.  Check the mkmf.log file for more
+    details.  You may need configuration options.
+
+__Solución__
+
+    sudo apt-get install postgresql-server-dev-all  
+
+Volví a ejecutar ```gem install do_postgres -v '0.10.14'```
+
+    bundle install 
