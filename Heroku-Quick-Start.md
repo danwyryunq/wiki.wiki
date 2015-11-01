@@ -1,14 +1,14 @@
 # Heroku getting started
 
-###Instalación 
+#### Instalación 
     wget -O- https://toolbelt.heroku.com/install-ubuntu.sh | sh
-###Login
+#### Login
     heroku login
     # Enter your Heroku credentials.
     # Email: ruby@example.com
     # Password:
     # ... 
-### creación del proyecto 
+#### Creación del proyecto 
     git clone https://github.com/usuario/proyecto
     cd proyecto/ 
     heroku create
@@ -16,7 +16,19 @@
     #https://mighty-beach-4644.herokuapp.com/ | https://git.heroku.com/mighty-beach-4644.git
     #Git remote heroku added
 **mighty-beach-4644** es el nombre generado automáticamente para la app que acabo de crear en Heroku. 
-### Deployment
+#### Deployment
     git push heroku master
-    heroku open
+
 la url pasaría a ser:  https://**mighty-beach-4644**.herokuapp.com/
+#### Configurar Procfile
+Dentro del archivo Procfile en el directorio raiz hay que definir que comando se tiene que ejecutar para que corra la aplicación: 
+    web: bundle exec puma -C config/puma.rb
+Para mas info sobre eso [acá](https://devcenter.heroku.com/articles/getting-started-with-ruby#define-a-procfile)
+
+    heroku open
+--------------------------------------------------------------------------
+##### Logs
+heroku logs --tail
+#####
+
+
