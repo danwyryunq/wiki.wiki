@@ -33,8 +33,10 @@ La configuración de dependencias se hace localmente, mediante el Gemfile igual 
 ##### Correr la app localmente
     bundle exec rake db:create db:migrate
     heroku local web
-La app va a correr en **http://localhost:5000**
+La app va a correr en **http://localhost:5000**.
+
 ```heroku local``` examina el Procfile para saber que correr. 
+
 [Info detallada sobre configuración de la BD](https://devcenter.heroku.com/articles/getting-started-with-ruby#run-the-app-locally)
 ##### Pushear modificaciones a Heroku: 
     git push heroku master
