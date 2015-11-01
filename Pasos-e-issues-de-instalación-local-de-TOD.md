@@ -115,6 +115,9 @@ __Solución__
     gem install do_postgres -v '0.10.14'
     bundle install 
 
+    bundle exec rake dm:create 
+    bundle exec rake dm:migrate 
+
 
 # Resumen
     sudo apt-get install qt4-qmake libqt4-dev libpq-dev postgresql-server-dev-all  
