@@ -1,3 +1,13 @@
+El ambiente: 
+Debian GNU/Linux 8.1 (Jessie)
+```
+# cat /etc/debian_version
+8.1
+# uname -a
+Linux servidorhacker 3.16.0-4-amd64 #1 SMP Debian 3.16.7-ckt11-1+deb8u3 (2015-08-04) x86_64 GNU/Linux
+```
+
+
 ### Pasos para la instalación
     git clone https://github.com/eislattenerowyry/tod
     cd tod
