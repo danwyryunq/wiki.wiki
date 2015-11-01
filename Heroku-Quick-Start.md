@@ -38,6 +38,7 @@ La app va a correr en **http://localhost:5000**.
 ```heroku local``` examina el Procfile para saber que correr. 
 
 [Info sobre correr la app localmente](https://devcenter.heroku.com/articles/getting-started-with-ruby#run-the-app-locally)
+
 [Info detallada sobre configuración de la BD](https://devcenter.heroku.com/articles/getting-started-with-ruby#use-a-database)
 ##### Pushear modificaciones a Heroku: 
     git push heroku master
