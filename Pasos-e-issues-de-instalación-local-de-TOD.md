@@ -43,20 +43,20 @@ __Problem__
 Gem::Ext::BuildError: ERROR: Failed to build gem native extension.
 
     /usr/local/rvm/rubies/ruby-1.9.3-p551/bin/ruby -r ./siteconf20151101-15929-tqvb0j.rb extconf.rb 
-cd src/ && /usr/lib/x86_64-linux-gnu/qt4/bin/qmake /usr/local/rvm/gems/ruby-1.9.3-p551/gems/capybara-webkit-1.5.2/src/webkit_server.pro -o Makefile.webkit_server
-cd src/ && make -f Makefile.webkit_server 
-make[1]: Entering directory '/usr/local/rvm/gems/ruby-1.9.3-p551/gems/capybara-webkit-1.5.2/src'
-g++ -m64 -pipe -O2 -Wall -W -D_REENTRANT -DQT_NO_DEBUG -DQT_WEBKIT_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_CORE_LIB -I/usr/share/qt4/mkspecs/linux-g++-64 -I. -I/usr/include/qt4/QtCore -I/usr/include/qt4/QtNetwork -I/usr/include/qt4/QtGui -I/usr/include/qt4/QtWebKit -I/usr/include/qt4 -Ibuild -x c++-header -c stable.h -o build/webkit_server.gch/c++
-stable.h:1:24: fatal error: QApplication: No such file or directory
- #include <QApplication>
+    cd src/ && /usr/lib/x86_64-linux-gnu/qt4/bin/qmake /usr/local/rvm/gems/ruby-1.9.3-p551/gems/capybara-webkit-1.5.2/src/webkit_server.pro -o Makefile.webkit_server
+    cd src/ && make -f Makefile.webkit_server 
+    make[1]: Entering directory '/usr/local/rvm/gems/ruby-1.9.3-p551/gems/capybara-webkit-1.5.2/src'
+    g++ -m64 -pipe -O2 -Wall -W -D_REENTRANT -DQT_NO_DEBUG -DQT_WEBKIT_LIB -DQT_GUI_LIB -DQT_NETWORK_LIB -DQT_CORE_LIB -I/usr/share/qt4/mkspecs/linux-g++-64 -I. -I/usr/include/qt4/QtCore -I/usr/include/qt4/QtNetwork -I/usr/include/qt4/QtGui -I/usr/include/qt4/QtWebKit -I/usr/include/qt4 -Ibuild -x c++-header -c stable.h -o build/webkit_server.gch/c++
+    stable.h:1:24: fatal error: QApplication: No such file or directory
+    #include <QApplication>
                         ^
-compilation terminated.
-Makefile.webkit_server:491: recipe for target 'build/webkit_server.gch/c++' failed
-make[1]: *** [build/webkit_server.gch/c++] Error 1
-make[1]: Leaving directory '/usr/local/rvm/gems/ruby-1.9.3-p551/gems/capybara-webkit-1.5.2/src'
-Makefile:39: recipe for target 'sub-src-webkit_server-pro-make_default-ordered' failed
-make: *** [sub-src-webkit_server-pro-make_default-ordered] Error 2
-Command 'make' failed
+    compilation terminated.
+    Makefile.webkit_server:491: recipe for target 'build/webkit_server.gch/c++' failed
+    make[1]: *** [build/webkit_server.gch/c++] Error 1
+    make[1]: Leaving directory '/usr/local/rvm/gems/ruby-1.9.3-p551/gems/capybara-webkit-1.5.2/src'
+    Makefile:39: recipe for target 'sub-src-webkit_server-pro-make_default-ordered' failed
+    make: *** [sub-src-webkit_server-pro-make_default-ordered] Error 2
+    Command 'make' failed
 
 __Solución__
     sudo apt-get install libqt4-dev
