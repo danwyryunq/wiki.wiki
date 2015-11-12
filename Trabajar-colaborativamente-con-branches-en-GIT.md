@@ -27,5 +27,5 @@ Borrar el branch una vez mergeado
 ```
 git branch -d user_story_1
 git push origin develop
-git push origin delete user_story_1
+git push origin --delete user_story_1
 ```
