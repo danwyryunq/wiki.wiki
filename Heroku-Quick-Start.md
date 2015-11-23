@@ -47,3 +47,7 @@ La app va a correr en **http://localhost:5000**.
 ##### Ver mis apps 
     heroku ps
 [Mas info](https://devcenter.heroku.com/articles/getting-started-with-ruby#scale-the-app)
+
+##### particularmente para TOD:
+
+heroku run rake dm:auto:migrate
