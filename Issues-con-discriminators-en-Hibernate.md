@@ -1,6 +1,6 @@
 Cuando se tiene que definir un <discriminator> en el mapping xml que tiene una clase con herencias, el tag discriminator debe ponerse al inicio del class, antes de definir las columnas: 
 
-Mal> 
+Mal: 
     <hibernate-mapping default-access="field">
         <class name="domain.Notification" table="Notifications">
             <id column="ID" name="id">
@@ -11,7 +11,7 @@ Mal>
         </class>
     </hibernate-mapping>
 
-BIEN> 
+__BIEN:__
     <hibernate-mapping default-access="field">
         <class name="domain.Notification" table="Notifications">
             <id column="ID" name="id">
