@@ -4,9 +4,7 @@ Mal:
 ```
 <hibernate-mapping default-access="field">
   <class name="domain.Notification" table="Notifications">
-    <id column="ID" name="id">
-      <generator class="native" />
-    </id>
+    <id> ... </id>
     <property name="timestamp" type = "org.joda.time.contrib.hibernate.PersistentDateTime"/>
     <discriminator column="type" type="domain.NotificationType"/>
   </class>
@@ -16,11 +14,9 @@ __BIEN:__
 ```
 <hibernate-mapping default-access="field">
   <class name="domain.Notification" table="Notifications">
-    <id column="ID" name="id">
-      <generator class="native" />
-    </id>
-    <property name="timestamp" type = "org.joda.time.contrib.hibernate.PersistentDateTime"/>
+    <id> ... </id>
     <discriminator column="type" type="domain.NotificationType"/>
+    <property name="timestamp" type = "org.joda.time.contrib.hibernate.PersistentDateTime"/>
   </class>
 </hibernate-mapping>
 ```
