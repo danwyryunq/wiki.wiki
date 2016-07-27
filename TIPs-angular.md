@@ -1,0 +1,2 @@
+
+https://github.com/angular/angular.js/wiki/Understanding-Scopes#ngRepeat
