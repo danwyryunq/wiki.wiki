@@ -5,6 +5,6 @@
 - https://www.info.ucl.ac.be/~pvr/cvvanroy.html
 
 ### Getting started
-- http://library.readscheme.org/page1.html
 - http://www.cs.toronto.edu/~sme/presentations/cat101.pdf (Category theory intro simplificada) 
-
+- http://www.ccs.neu.edu/home/matthias/HtDP2e/index.html
+- http://library.readscheme.org/page1.html
